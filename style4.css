@@ -1,0 +1,38 @@
+/* Estilos generales para el contenedor y las columnas */
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+/* 1. Contenedor (Flexbox) */
+.contenedor {
+    display: flex;
+    flex-wrap: wrap; /* Permite que las columnas se apilen cuando no hay espacio */
+    gap: 20px; /* Añade un espacio uniforme entre las columnas */
+}
+
+/* 2. Estilos base para las columnas */
+.columna {
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+    padding: 20px;
+    box-sizing: border-box; /* Asegura que el padding no aumente el tamaño total */
+}
+
+/* 3. Media Queries */
+
+/* Estilos para pantallas pequeñas (hasta 767px de ancho) */
+@media (max-width: 767px) {
+    .columna {
+        /* Ocupa el 100% del ancho del contenedor y se apila */
+        flex: 100%; 
+    }
+}
+
+/* Estilos para pantallas medianas y grandes (768px o más) */
+@media (min-width: 768px) {
+    .columna {
+        /* Ocupa la mitad del ancho disponible, haciendo que se coloquen una al lado de la otra */
+        flex: 1; 
+    }
+}

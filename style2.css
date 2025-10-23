@@ -1,0 +1,63 @@
+body {
+    height: 300vh;
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.caja {
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    line-height: 150px;
+    margin: 20px 0;
+}
+
+.static {
+    background-color: lightcoral;
+    position: static;
+}
+
+.relative {
+    background-color: lightgreen;
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+.contenedor-absolute {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    border: 2px dashed gray;
+    margin: 20px 0;
+}
+
+.absolute {
+    background-color: lightblue;
+    position: absolute;
+    top: 50px;
+    right: 10px;
+}
+
+.fixed {
+    background-color: lightsalmon;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.caja-sticky-container {
+    height: 500px;
+    border: 2px dashed purple;
+    margin-top: 500px;
+}
+
+.sticky {
+    background-color: gold;
+    position: sticky;
+    top: 0;
+}
